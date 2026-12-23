@@ -1,0 +1,22 @@
+# Large model caches & R session files
+*.rds
+*.rda
+*.RData
+.Rhistory
+.Rproj.user/
+
+# Generated runtime folders
+hasil_perbandingan_*/
+checkpoint_stage1/
+checkpoint_stage2/
+*.adj
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.tmp

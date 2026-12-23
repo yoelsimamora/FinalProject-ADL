@@ -1,0 +1,15 @@
+Scope,Model,Residual,n_connected,Moran_I,Z_score,p_value
+Stage2_Final (Y>0),ZTNB (Non-Spasial),Raw (Y - EY_pos),5598,0.2899,30.26,3.94e-201
+Stage2_Final (Y>0),ZTNB_BYM2 (Spasial),Raw (Y - EY_pos),5598,0.0713,7.5,6.56e-14
+Stage2_Final (Y>0),ZTNB (Non-Spasial),Log (log Y - log EY_pos),5598,0.3645,37.73,0
+Stage2_Final (Y>0),ZTNB_BYM2 (Spasial),Log (log Y - log EY_pos),5598,-0.023,-2.36,0.0183
+Stage2_CV (Y>0),ZTNB (Non-Spasial),Raw (Y - EY_pos),5598,0.3227,33.91,5.31e-252
+Stage2_CV (Y>0),ZTNB_BYM2 (Spasial),Raw (Y - EY_pos),5598,0.3016,31.51,5.89e-218
+Stage2_CV (Y>0),ZTNB (Non-Spasial),Log (log Y - log EY_pos),5598,0.3814,39.48,0
+Stage2_CV (Y>0),ZTNB_BYM2 (Spasial),Log (log Y - log EY_pos),5598,0.307,31.78,1.37e-221
+Hurdle_CV (All 17147),FL_XGB_Fusion_ZTNB,Raw (Y - EY_hard),17147,0.2938,76.03,0
+Hurdle_CV (All 17147),FL_XGB_Fusion_ZTNB_BYM2,Raw (Y - EY_hard),17147,0.2875,74.56,0
+Hurdle_CV (All 17147),XGBoost_ZTNB,Raw (Y - EY_hard),17147,0.2921,75.66,0
+Hurdle_CV (All 17147),XGBoost_ZTNB_BYM2,Raw (Y - EY_hard),17147,0.2884,74.79,0
+Hurdle_CV (All 17147),XGB_DualFocal_ZTNB,Raw (Y - EY_hard),17147,0.2466,63.94,0
+Hurdle_CV (All 17147),XGB_DualFocal_ZTNB_BYM2,Raw (Y - EY_hard),17147,0.285,73.89,0
